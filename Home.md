@@ -4,11 +4,11 @@ Welcome to the Android-Custom-Notification.
 
 Here, i am describes about :
 
-* How to send Notification from your application.
-* How to Customize the Notification.
-* How to add Action Button in Notification.
-* How to implemented Explict Intent in Notification.
-* How to implemented Implicit Intent in Notification.
+1. **How to send Notification from your application.**
+2. How to Customize the Notification.
+3. How to add Action Button in Notification.
+4. How to implemented Explict Intent in Notification.
+5. How to implemented Implicit Intent in Notification.
 
 # Output
 
