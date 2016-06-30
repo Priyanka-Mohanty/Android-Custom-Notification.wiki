@@ -2,7 +2,7 @@
 
 Here, i am describes about :
 
-1. How to send Notification from your application.
+[How to send Notification from your application](https://github.com/Priyanka-Mohanty/Android-Custom-Notification/wiki/How-to-send-Notification-from-your-application.)
 2. How to Customize the Notification.
 3. How to add Action Button in Notification.
 4. How to implemented Explict Intent in Notification.
