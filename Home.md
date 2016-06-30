@@ -2,13 +2,13 @@
 
 Here, i am describes about :
 
-# 1. How to send Notification from your application.
-# 2. How to Customize the Notification.
-# 3. How to add Action Button in Notification.
-# 4. How to implemented Explict Intent in Notification.
-# 5. How to implemented Implicit Intent in Notification.
+ 1. How to send Notification from your application.
+ 2. How to Customize the Notification.
+ 3. How to add Action Button in Notification.
+ 4. How to implemented Explicit Intent in Notification.
+ 5. How to implemented Implicit Intent in Notification.
 
-       `// Set Notification Title
+        `// Set Notification Title
         String strTitle = "You Got New Notification.";
         // Set Notification Text
         String strText = "Hi,How are You?";
@@ -58,7 +58,6 @@ Here, i am describes about :
         NotificationManager notificationmanager = (NotificationManager) context.getSystemService(Context.NOTIFICATION_SERVICE);
         // Build Notification with Notification Manager
         notificationmanager.notify(0, builder.build());`
-
 
 
 
