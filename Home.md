@@ -2,11 +2,11 @@
 
 Here, i am describes about :
 
- 1. How to send Notification from your application.
- 2. How to Customize the Notification.
- 3. How to add Action Button in Notification.
- 4. How to implemented Explicit Intent in Notification.
- 5. How to implemented Implicit Intent in Notification.
+* How to send Notification from your application.
+* How to Customize the Notification.
+* How to add Action Button in Notification.
+* How to implemented Explicit Intent in Notification.
+* How to implemented Implicit Intent in Notification.
 
         `// Set Notification Title
         String strTitle = "You Got New Notification.";
