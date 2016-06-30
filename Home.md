@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 Here, i am describes about :
 
@@ -7,6 +7,13 @@ Here, i am describes about :
 3. How to add Action Button in Notification.
 4. How to implemented Explict Intent in Notification.
 5. How to implemented Implicit Intent in Notification.
+
+##  1.How to send Notification from your application.
+
+
+
+
+
 
 # Output
 
@@ -19,5 +26,7 @@ Here, i am describes about :
 ![Fifth Screen](https://github.com/Priyanka-Mohanty/Android-Custom-Notification/blob/master/Images/Screenshot_20160630-114944.png)![Sixth Screen](https://github.com/Priyanka-Mohanty/Android-Custom-Notification/blob/master/Images/Screenshot_20160630-115003.png)
 
 ![Seven Screen](https://github.com/Priyanka-Mohanty/Android-Custom-Notification/blob/master/Images/Screenshot_20160630-115008.png)
+
+
 
 
